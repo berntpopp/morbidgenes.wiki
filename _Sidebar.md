@@ -4,12 +4,12 @@
 [Aims & Scope](Aims-&-Scope)
 
 ## Data used
-[Datasets incorporated](Datasets)
-[MorbidUpdateR]()
+- [Datasets incorporated](Datasets)
+- [MorbidUpdateR](https://github.com/HUGLeipzig/MorbidUpdateR)
 
 ## Components
-- [API]()
-- [APP]()
-- [DB]()
+- [API](API)
+- [App](APP)
+- [Database](DB)
 
 
